@@ -2,7 +2,8 @@ import React from "react";
 import { Route, Routes } from "react-router-dom";
 import { BrowserRouter } from "react-router-dom";
 import { useEffect, useState } from "react";
-import "./App.css";
+// import "./App.css";
+import "./index.css";
 import Signup from "./components/Singup";
 import Login from "./components/Login";
 import EmailVerify from "./components/EmailVerify";
@@ -19,6 +20,7 @@ import DayLog from "./components/DayLog";
 import NotFound from "./components/NotFound";
 import Compiler from "./codeAi/components/Compilers";
 import Inst from "./codeAi/components/Inst";
+import InfoCoponent from "./codeAi/components/InfoCoponent";
 
 function App() {
   const [isAllowed, setIsAllowed] = useState(window.innerWidth >= 1000);
@@ -34,16 +36,7 @@ function App() {
 
   if (!isAllowed) {
     return (
-      <div className="nullScreen">
-        <div className="block-screen">
-          <h1>Screen Too Small</h1>
-          <p>
-            Please open this application on a device with a width of at least 11
-            inches.
-          </p>
-          <p className="comp">🖥🖥🖥🖥🖥</p>
-        </div>
-      </div>
+      <InfoCoponent message="CSphere is best experienced on desktop devices." />
     );
   }
 
