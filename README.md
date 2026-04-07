@@ -117,4 +117,8 @@ Stay tuned for updates!
 📧 Email: rdanishrizwan@example.com
 <br>
 💼 Team: CSphere Dev Core
+<div align="center">
 
+Built with precision for **Legixo Thinklabs** · Full Stack Intern Assignment
+
+</div>
