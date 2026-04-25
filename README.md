@@ -119,6 +119,5 @@ Stay tuned for updates!
 💼 Team: CSphere Dev Core
 <div align="center">
 
-Built with precision for **Legixo Thinklabs** · Full Stack Intern Assignment
 
 </div>
